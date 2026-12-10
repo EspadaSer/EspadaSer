@@ -50,7 +50,7 @@
 ## Some Numbers <img src="icons/stats.svg" width="32" alt="">
 
 <p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=espadaser&show_icons=true&theme=nightowl&hide=stars" alt="My Github Stats">
+  <a href="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=espadaser&theme=dark"><img align="center" src="stats.svg" alt="My Github Stats"></a>
 </p>
 
 ## You are visitor number ... <img src="icons/ticket.svg" width="32" alt="Entradas">
